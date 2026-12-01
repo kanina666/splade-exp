@@ -1,0 +1,46 @@
+[
+ {
+  "model": "splade-cocondenser-ensembledistil",
+  "params_M": 109.5,
+  "cpu1_median_us": 98436.3,
+  "cpu1_p95_us": 127330.4,
+  "cpu4_median_us": 36882.8,
+  "gpu16_median_us": 43490.2,
+  "MRR@10": 0.847,
+  "overlap@10_vs_ref": 0.9997,
+  "nnz_q": 44.6
+ },
+ {
+  "model": "stud_L-2_H-128_A-2",
+  "params_M": 4.4,
+  "cpu1_median_us": 6408.0,
+  "cpu1_p95_us": 9183.4,
+  "cpu4_median_us": 3551.6,
+  "gpu16_median_us": 37391.8,
+  "MRR@10": 0.8163,
+  "overlap@10_vs_ref": 0.6884,
+  "nnz_q": 15.2
+ },
+ {
+  "model": "stud_L-4_H-256_A-4",
+  "params_M": 11.2,
+  "cpu1_median_us": 13265.0,
+  "cpu1_p95_us": 18677.2,
+  "cpu4_median_us": 6499.7,
+  "gpu16_median_us": 37625.2,
+  "MRR@10": 0.8327,
+  "overlap@10_vs_ref": 0.7696,
+  "nnz_q": 22.1
+ },
+ {
+  "model": "stud_L-4_H-512_A-8",
+  "params_M": 28.8,
+  "cpu1_median_us": 31331.9,
+  "cpu1_p95_us": 39225.5,
+  "cpu4_median_us": 12627.9,
+  "gpu16_median_us": 37582.5,
+  "MRR@10": 0.8366,
+  "overlap@10_vs_ref": 0.8129,
+  "nnz_q": 26.7
+ }
+]

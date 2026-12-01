@@ -1,0 +1,128 @@
+[
+ {
+  "variant": "teacher",
+  "config": "cut=3,hf=0.95",
+  "recall@10": null,
+  "MRR@10": 0.3852,
+  "median_us": 1150.5,
+  "p95_us": 4149.0,
+  "speedup_vs_base": 1.285
+ },
+ {
+  "variant": "L2_r256",
+  "config": "cut=3,hf=0.95",
+  "recall@10": null,
+  "MRR@10": 0.3648,
+  "median_us": 1633.1,
+  "p95_us": 4790.2,
+  "speedup_vs_base": 1.0
+ },
+ {
+  "variant": "L2_r256_ft",
+  "config": "cut=3,hf=0.95",
+  "recall@10": null,
+  "MRR@10": 0.3671,
+  "median_us": 1550.3,
+  "p95_us": 4524.4,
+  "speedup_vs_base": 1.034
+ },
+ {
+  "variant": "L2_r256_topc05",
+  "config": "cut=3,hf=0.95",
+  "recall@10": null,
+  "MRR@10": 0.3631,
+  "median_us": 1517.3,
+  "p95_us": 4313.3,
+  "speedup_vs_base": 1.077
+ },
+ {
+  "variant": "L2_r256_topc2",
+  "config": "cut=3,hf=0.95",
+  "recall@10": null,
+  "MRR@10": 0.3269,
+  "median_us": 1521.9,
+  "p95_us": 4420.6,
+  "speedup_vs_base": 1.125
+ },
+ {
+  "variant": "L2_r256_flops01",
+  "config": "cut=3,hf=0.95",
+  "recall@10": null,
+  "MRR@10": 0.3714,
+  "median_us": 1477.8,
+  "p95_us": 4517.7,
+  "speedup_vs_base": 1.07
+ },
+ {
+  "variant": "L2_r256_flops03",
+  "config": "cut=3,hf=0.95",
+  "recall@10": null,
+  "MRR@10": 0.3719,
+  "median_us": 1405.4,
+  "p95_us": 4227.1,
+  "speedup_vs_base": 1.108
+ },
+ {
+  "variant": "teacher",
+  "config": "cut=10,hf=1.0",
+  "recall@10": null,
+  "MRR@10": 0.3978,
+  "median_us": 1887.0,
+  "p95_us": 5656.5,
+  "speedup_vs_base": 1.231
+ },
+ {
+  "variant": "L2_r256",
+  "config": "cut=10,hf=1.0",
+  "recall@10": null,
+  "MRR@10": 0.3884,
+  "median_us": 2490.5,
+  "p95_us": 6539.2,
+  "speedup_vs_base": 1.0
+ },
+ {
+  "variant": "L2_r256_ft",
+  "config": "cut=10,hf=1.0",
+  "recall@10": null,
+  "MRR@10": 0.3907,
+  "median_us": 2365.4,
+  "p95_us": 6297.2,
+  "speedup_vs_base": 1.043
+ },
+ {
+  "variant": "L2_r256_topc05",
+  "config": "cut=10,hf=1.0",
+  "recall@10": null,
+  "MRR@10": 0.388,
+  "median_us": 2327.9,
+  "p95_us": 6010.0,
+  "speedup_vs_base": 1.084
+ },
+ {
+  "variant": "L2_r256_topc2",
+  "config": "cut=10,hf=1.0",
+  "recall@10": null,
+  "MRR@10": 0.3811,
+  "median_us": 2295.5,
+  "p95_us": 5707.4,
+  "speedup_vs_base": 1.123
+ },
+ {
+  "variant": "L2_r256_flops01",
+  "config": "cut=10,hf=1.0",
+  "recall@10": null,
+  "MRR@10": 0.3894,
+  "median_us": 2246.9,
+  "p95_us": 6098.3,
+  "speedup_vs_base": 1.084
+ },
+ {
+  "variant": "L2_r256_flops03",
+  "config": "cut=10,hf=1.0",
+  "recall@10": null,
+  "MRR@10": 0.3887,
+  "median_us": 2139.2,
+  "p95_us": 5889.2,
+  "speedup_vs_base": 1.118
+ }
+]

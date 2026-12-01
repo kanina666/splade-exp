@@ -1,0 +1,1 @@
+[{"variant": "splade-coc CPU 1\u043f", "median_us": 98436.3, "p95_us": 127330.4}, {"variant": "splade-coc CPU 4\u043f", "median_us": 36882.8, "p95_us": 36882.8}, {"variant": "splade-coc GPU fp16", "median_us": 43490.2, "p95_us": 43490.2}]

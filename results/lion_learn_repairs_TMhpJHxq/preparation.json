@@ -1,0 +1,9 @@
+{
+  "used": 3000,
+  "eligible_aux": 2981,
+  "status": {
+    "adjusted": 2856,
+    "unchanged": 125,
+    "pool_margin_too_small": 19
+  }
+}

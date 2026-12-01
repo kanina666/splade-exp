@@ -1,0 +1,144 @@
+[
+ {
+  "variant": "gpu-fp32",
+  "batch": 1,
+  "n": 500,
+  "us_per_query": 13870.6,
+  "batch_median_ms": 13.46,
+  "batch_p95_ms": 16.77,
+  "tokenize_share": 0.025
+ },
+ {
+  "variant": "gpu-fp32",
+  "batch": 8,
+  "n": 2000,
+  "us_per_query": 2520.8,
+  "batch_median_ms": 19.68,
+  "batch_p95_ms": 25.25,
+  "tokenize_share": 0.153
+ },
+ {
+  "variant": "gpu-fp32",
+  "batch": 32,
+  "n": 2000,
+  "us_per_query": 1040.4,
+  "batch_median_ms": 32.11,
+  "batch_p95_ms": 43.79,
+  "tokenize_share": 0.198
+ },
+ {
+  "variant": "gpu-fp32",
+  "batch": 128,
+  "n": 2000,
+  "us_per_query": 1013.8,
+  "batch_median_ms": 114.83,
+  "batch_p95_ms": 200.94,
+  "tokenize_share": 0.118
+ },
+ {
+  "variant": "gpu-fp32",
+  "batch": 512,
+  "n": 2000,
+  "us_per_query": 1314.1,
+  "batch_median_ms": 603.73,
+  "batch_p95_ms": 906.22,
+  "tokenize_share": 0.061
+ },
+ {
+  "variant": "gpu-fp16-half",
+  "batch": 1,
+  "n": 500,
+  "us_per_query": 12893.4,
+  "batch_median_ms": 12.64,
+  "batch_p95_ms": 15.0,
+  "tokenize_share": 0.025,
+  "cos_vs_ref_min": 0.99999
+ },
+ {
+  "variant": "gpu-fp16-half",
+  "batch": 8,
+  "n": 2000,
+  "us_per_query": 2497.9,
+  "batch_median_ms": 19.27,
+  "batch_p95_ms": 25.83,
+  "tokenize_share": 0.179,
+  "cos_vs_ref_min": 0.99999
+ },
+ {
+  "variant": "gpu-fp16-half",
+  "batch": 32,
+  "n": 2000,
+  "us_per_query": 898.5,
+  "batch_median_ms": 27.64,
+  "batch_p95_ms": 35.85,
+  "tokenize_share": 0.355,
+  "cos_vs_ref_min": 0.99999
+ },
+ {
+  "variant": "gpu-fp16-half",
+  "batch": 128,
+  "n": 2000,
+  "us_per_query": 371.3,
+  "batch_median_ms": 42.95,
+  "batch_p95_ms": 69.87,
+  "tokenize_share": 0.362,
+  "cos_vs_ref_min": 0.99999
+ },
+ {
+  "variant": "gpu-fp16-half",
+  "batch": 512,
+  "n": 2000,
+  "us_per_query": 376.8,
+  "batch_median_ms": 170.78,
+  "batch_p95_ms": 255.57,
+  "tokenize_share": 0.24,
+  "cos_vs_ref_min": 0.99999
+ },
+ {
+  "variant": "gpu-fp16-autocast",
+  "batch": 1,
+  "n": 500,
+  "us_per_query": 21572.2,
+  "batch_median_ms": 20.8,
+  "batch_p95_ms": 27.71,
+  "tokenize_share": 0.019,
+  "cos_vs_ref_min": 1.0
+ },
+ {
+  "variant": "gpu-fp16-autocast",
+  "batch": 128,
+  "n": 2000,
+  "us_per_query": 454.3,
+  "batch_median_ms": 53.67,
+  "batch_p95_ms": 79.85,
+  "tokenize_share": 0.306,
+  "cos_vs_ref_min": 1.0
+ },
+ {
+  "variant": "cpu-fp32-4t",
+  "batch": 1,
+  "n": 256,
+  "us_per_query": 45344.3,
+  "batch_median_ms": 44.1,
+  "batch_p95_ms": 56.37,
+  "tokenize_share": 0.009
+ },
+ {
+  "variant": "cpu-fp32-4t",
+  "batch": 8,
+  "n": 256,
+  "us_per_query": 24029.2,
+  "batch_median_ms": 183.01,
+  "batch_p95_ms": 251.59,
+  "tokenize_share": 0.015
+ },
+ {
+  "variant": "cpu-fp32-4t",
+  "batch": 32,
+  "n": 256,
+  "us_per_query": 28906.9,
+  "batch_median_ms": 969.58,
+  "batch_p95_ms": 1049.72,
+  "tokenize_share": 0.01
+ }
+]

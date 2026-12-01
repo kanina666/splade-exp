@@ -1,0 +1,6 @@
+# env311: SEISMIC search and simulator scripts.
+numpy==2.4.6
+scikit-learn==1.9.1
+scipy==1.17.1
+# pyseismic-lsr 0.5.4 with third_party/seismic/seismic_stop.patch, built from the bundled archive
+# by scripts/build_and_run_adaptive.sh (the plain PyPI build lacks search_adaptive).

@@ -1,0 +1,207 @@
+[
+ {
+  "variant": "teacher",
+  "config": "exact",
+  "MRR@10": 0.872
+ },
+ {
+  "variant": "L2_r256",
+  "config": "exact",
+  "MRR@10": 0.8535
+ },
+ {
+  "variant": "L2_r256_bb",
+  "config": "exact",
+  "MRR@10": 0.8563
+ },
+ {
+  "variant": "L2_r256_bb_df",
+  "config": "exact",
+  "MRR@10": 0.8574
+ },
+ {
+  "variant": "L2_r256_bb_qrels",
+  "config": "exact",
+  "MRR@10": 0.8506
+ },
+ {
+  "variant": "teacher",
+  "config": "cut=3,hf=0.95",
+  "recall@10": 0.9524,
+  "MRR@10": 0.8685,
+  "median_us": 5330.4,
+  "p95_us": 11284.4,
+  "speedup_vs_base": 1.163
+ },
+ {
+  "variant": "L2_r256",
+  "config": "cut=3,hf=0.95",
+  "recall@10": 0.9617,
+  "MRR@10": 0.851,
+  "median_us": 6402.8,
+  "p95_us": 12467.1,
+  "speedup_vs_base": 1.0
+ },
+ {
+  "variant": "L2_r256_bb",
+  "config": "cut=3,hf=0.95",
+  "recall@10": 0.9613,
+  "MRR@10": 0.8551,
+  "median_us": 6061.1,
+  "p95_us": 11751.1,
+  "speedup_vs_base": 1.055
+ },
+ {
+  "variant": "L2_r256_bb_df",
+  "config": "cut=3,hf=0.95",
+  "recall@10": 0.9637,
+  "MRR@10": 0.856,
+  "median_us": 5940.2,
+  "p95_us": 11920.3,
+  "speedup_vs_base": 1.067
+ },
+ {
+  "variant": "L2_r256_bb_qrels",
+  "config": "cut=3,hf=0.95",
+  "recall@10": 0.975,
+  "MRR@10": 0.8497,
+  "median_us": 4959.1,
+  "p95_us": 9922.1,
+  "speedup_vs_base": 1.246
+ },
+ {
+  "variant": "teacher",
+  "config": "cut=5,hf=0.9",
+  "recall@10": 0.9905,
+  "MRR@10": 0.8722,
+  "median_us": 8435.6,
+  "p95_us": 16716.3,
+  "speedup_vs_base": 1.165
+ },
+ {
+  "variant": "L2_r256",
+  "config": "cut=5,hf=0.9",
+  "recall@10": 0.9905,
+  "MRR@10": 0.8532,
+  "median_us": 9980.4,
+  "p95_us": 18730.4,
+  "speedup_vs_base": 1.0
+ },
+ {
+  "variant": "L2_r256_bb",
+  "config": "cut=5,hf=0.9",
+  "recall@10": 0.9919,
+  "MRR@10": 0.8562,
+  "median_us": 9421.6,
+  "p95_us": 17794.9,
+  "speedup_vs_base": 1.058
+ },
+ {
+  "variant": "L2_r256_bb_df",
+  "config": "cut=5,hf=0.9",
+  "recall@10": 0.9926,
+  "MRR@10": 0.8574,
+  "median_us": 9312.5,
+  "p95_us": 17585.3,
+  "speedup_vs_base": 1.066
+ },
+ {
+  "variant": "L2_r256_bb_qrels",
+  "config": "cut=5,hf=0.9",
+  "recall@10": 0.9958,
+  "MRR@10": 0.8503,
+  "median_us": 7769.5,
+  "p95_us": 15082.5,
+  "speedup_vs_base": 1.24
+ },
+ {
+  "variant": "teacher",
+  "config": "cut=10,hf=1.0",
+  "recall@10": 0.9971,
+  "MRR@10": 0.872,
+  "median_us": 9454.1,
+  "p95_us": 20385.9,
+  "speedup_vs_base": 1.168
+ },
+ {
+  "variant": "L2_r256",
+  "config": "cut=10,hf=1.0",
+  "recall@10": 0.9979,
+  "MRR@10": 0.8535,
+  "median_us": 11198.4,
+  "p95_us": 22965.7,
+  "speedup_vs_base": 1.0
+ },
+ {
+  "variant": "L2_r256_bb",
+  "config": "cut=10,hf=1.0",
+  "recall@10": 0.9981,
+  "MRR@10": 0.8563,
+  "median_us": 10355.7,
+  "p95_us": 21605.3,
+  "speedup_vs_base": 1.067
+ },
+ {
+  "variant": "L2_r256_bb_df",
+  "config": "cut=10,hf=1.0",
+  "recall@10": 0.9985,
+  "MRR@10": 0.8574,
+  "median_us": 10386.3,
+  "p95_us": 21603.8,
+  "speedup_vs_base": 1.081
+ },
+ {
+  "variant": "L2_r256_bb_qrels",
+  "config": "cut=10,hf=1.0",
+  "recall@10": 0.9985,
+  "MRR@10": 0.8506,
+  "median_us": 8506.2,
+  "p95_us": 17463.5,
+  "speedup_vs_base": 1.303
+ },
+ {
+  "variant": "teacher",
+  "config": "cut=20,hf=1.0",
+  "recall@10": 0.9996,
+  "MRR@10": 0.872,
+  "median_us": 14210.6,
+  "p95_us": 31732.1,
+  "speedup_vs_base": 1.173
+ },
+ {
+  "variant": "L2_r256",
+  "config": "cut=20,hf=1.0",
+  "recall@10": 0.9995,
+  "MRR@10": 0.8535,
+  "median_us": 16912.8,
+  "p95_us": 34843.3,
+  "speedup_vs_base": 1.0
+ },
+ {
+  "variant": "L2_r256_bb",
+  "config": "cut=20,hf=1.0",
+  "recall@10": 0.9996,
+  "MRR@10": 0.8563,
+  "median_us": 15489.7,
+  "p95_us": 33604.0,
+  "speedup_vs_base": 1.066
+ },
+ {
+  "variant": "L2_r256_bb_df",
+  "config": "cut=20,hf=1.0",
+  "recall@10": 0.9996,
+  "MRR@10": 0.8574,
+  "median_us": 15287.8,
+  "p95_us": 33064.4,
+  "speedup_vs_base": 1.071
+ },
+ {
+  "variant": "L2_r256_bb_qrels",
+  "config": "cut=20,hf=1.0",
+  "recall@10": 0.9995,
+  "MRR@10": 0.8506,
+  "median_us": 12579.6,
+  "p95_us": 27193.7,
+  "speedup_vs_base": 1.324
+ }
+]

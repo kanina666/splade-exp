@@ -1,0 +1,42 @@
+# logs and run outputs written to the repository root by scripts/*.sh
+*.log
+/*.txt
+!/requirements-*.txt
+/*.json
+/*.png
+/results_bundle/
+
+# data, vectors, indexes, checkpoints
+*.npz
+*.npy
+*.pt
+*.bin
+*.safetensors
+*.zip
+/msmarco*/
+/beir/
+/hf/
+
+# external code and build artefacts created by the scripts
+scaling-retriever/
+AdaSparse/
+seismic_patched/
+wheels_patched/
+
+# caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# environments
+.venv/
+venv/
+/env/
+/env311/
+/env_lion/
+.env
+
+# IDE
+.idea/
+.vscode/

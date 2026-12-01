@@ -1,0 +1,19 @@
+[tool.black]
+line-length = 120
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"
+line_length = 120
+known_first_party = [
+    "utils",
+    "seismic_utils",
+    "models",
+    "evaluation",
+    "distill",
+    "data",
+    "search",
+    "simulator",
+    "budget_proj",
+    "train_queries",
+]

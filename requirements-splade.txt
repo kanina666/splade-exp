@@ -1,0 +1,8 @@
+# env: SPLADE encoding, query-encoder speed and distillation scripts.
+huggingface_hub==2.2.0
+matplotlib==3.11.2
+numpy==2.5.4
+scikit-learn==1.9.1
+scipy==1.18.1
+torch==2.14.1
+transformers==5.20.2

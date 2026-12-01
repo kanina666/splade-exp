@@ -1,0 +1,12 @@
+# env_lion: Lion-SP-1B / AdaSparse scripts (src/models/lion.py, lion_*, ada_check, budget/implicit experiments).
+# scaling_retriever (Lion authors' code) is not on PyPI; see README.
+huggingface-hub==0.26.5
+numpy==1.26.4
+peft==0.14.0
+pyarrow==16.1.0
+scipy==1.13.1
+tokenizers==0.19.1
+torch==2.5.1
+transformers==4.43.1
+# not imported by this repository, but imported by scaling_retriever.modeling.llm_encoder
+ujson==6.0.0

@@ -1,0 +1,72 @@
+[
+ {
+  "config": "exact",
+  "recall@10": 1.0,
+  "MRR@10": 0.8203,
+  "median_us": 109400.8,
+  "p95_us": 120357.7
+ },
+ {
+  "config": "cut=1,hf=1.0",
+  "recall@10": 0.6325,
+  "MRR@10": 0.7902,
+  "median_us": 160.4,
+  "p95_us": 422.7
+ },
+ {
+  "config": "cut=2,hf=0.95",
+  "recall@10": 0.8786,
+  "MRR@10": 0.8169,
+  "median_us": 346.3,
+  "p95_us": 789.2
+ },
+ {
+  "config": "cut=3,hf=0.95",
+  "recall@10": 0.9577,
+  "MRR@10": 0.8195,
+  "median_us": 470.1,
+  "p95_us": 1085.6
+ },
+ {
+  "config": "cut=4,hf=0.9",
+  "recall@10": 0.9853,
+  "MRR@10": 0.8202,
+  "median_us": 706.4,
+  "p95_us": 1510.1
+ },
+ {
+  "config": "cut=5,hf=0.9",
+  "recall@10": 0.9898,
+  "MRR@10": 0.8201,
+  "median_us": 756.1,
+  "p95_us": 1688.9
+ },
+ {
+  "config": "cut=5,hf=0.85",
+  "recall@10": 0.9927,
+  "MRR@10": 0.8203,
+  "median_us": 915.1,
+  "p95_us": 1927.9
+ },
+ {
+  "config": "cut=6,hf=1.0",
+  "recall@10": 0.9788,
+  "MRR@10": 0.82,
+  "median_us": 604.3,
+  "p95_us": 1427.9
+ },
+ {
+  "config": "cut=8,hf=1.0",
+  "recall@10": 0.9797,
+  "MRR@10": 0.8199,
+  "median_us": 639.5,
+  "p95_us": 1541.8
+ },
+ {
+  "config": "cut=10,hf=1.0",
+  "recall@10": 0.9798,
+  "MRR@10": 0.8199,
+  "median_us": 651.8,
+  "p95_us": 1651.7
+ }
+]

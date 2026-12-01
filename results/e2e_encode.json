@@ -1,0 +1,48 @@
+[
+ {
+  "variant": "cpu-fp32-1t",
+  "median_us": 118717.3,
+  "p95_us": 149241.1,
+  "MRR@10": 0.847,
+  "overlap@10_vs_ref": 0.9997
+ },
+ {
+  "variant": "cpu-fp32-4t",
+  "median_us": 45572.0,
+  "p95_us": 55642.6
+ },
+ {
+  "variant": "cpu-int8-1t",
+  "median_us": 44522.9,
+  "p95_us": 65677.3,
+  "MRR@10": 0.839,
+  "overlap@10_vs_ref": 0.7983
+ },
+ {
+  "variant": "cpu-L4-1t",
+  "median_us": 60135.2,
+  "p95_us": 77915.4
+ },
+ {
+  "variant": "cpu-L2-1t",
+  "median_us": 45367.7,
+  "p95_us": 61649.7
+ },
+ {
+  "variant": "gpu-fp32",
+  "median_us": 13597.4,
+  "p95_us": 36198.4
+ },
+ {
+  "variant": "gpu-fp16",
+  "median_us": 20471.1,
+  "p95_us": 42317.7,
+  "MRR@10": 0.847,
+  "overlap@10_vs_ref": 0.9997
+ },
+ {
+  "variant": "inference-free",
+  "median_us": 127.4,
+  "p95_us": 170.4
+ }
+]

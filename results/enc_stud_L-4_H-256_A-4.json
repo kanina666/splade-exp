@@ -1,0 +1,1 @@
+[{"variant": "stud_L-4_H CPU 1\u043f", "median_us": 13265.0, "p95_us": 18677.2}, {"variant": "stud_L-4_H CPU 4\u043f", "median_us": 6499.7, "p95_us": 6499.7}, {"variant": "stud_L-4_H GPU fp16", "median_us": 37625.2, "p95_us": 37625.2}]

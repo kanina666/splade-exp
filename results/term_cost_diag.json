@@ -1,0 +1,182 @@
+[
+ {
+  "cut": 3,
+  "variant": "teacher",
+  "terms": 291.6705,
+  "mass_top": 0.05639665946364403,
+  "df_mean": 177069.431,
+  "df_median": 108133.0,
+  "df_sum_per_query_k": 531.2082929999999,
+  "overlap_with_ref": 1.0
+ },
+ {
+  "cut": 3,
+  "variant": "L2_r256",
+  "terms": 320.967,
+  "mass_top": 0.054272908717393875,
+  "df_mean": 176906.84583333333,
+  "df_median": 108810.5,
+  "df_sum_per_query_k": 530.7205375,
+  "overlap_with_ref": 0.6406666666666666
+ },
+ {
+  "cut": 3,
+  "variant": "L4",
+  "terms": 265.4065,
+  "mass_top": 0.06438861042261124,
+  "df_mean": 155357.51266666668,
+  "df_median": 97127.0,
+  "df_sum_per_query_k": 466.072538,
+  "overlap_with_ref": 0.6775
+ },
+ {
+  "cut": 3,
+  "variant": "L2",
+  "terms": 260.7435,
+  "mass_top": 0.06755276024341583,
+  "df_mean": 150160.16333333333,
+  "df_median": 93949.0,
+  "df_sum_per_query_k": 450.48049,
+  "overlap_with_ref": 0.6226666666666666
+ },
+ {
+  "cut": 3,
+  "variant": "L1_r256",
+  "terms": 345.092,
+  "mass_top": 0.05444003641605377,
+  "df_mean": 178495.542,
+  "df_median": 110140.5,
+  "df_sum_per_query_k": 535.486626,
+  "overlap_with_ref": 0.5808333333333333
+ },
+ {
+  "cut": 3,
+  "variant": "L0_r256",
+  "terms": 330.6595,
+  "mass_top": 0.07113642990589142,
+  "df_mean": 186757.02466666666,
+  "df_median": 111256.0,
+  "df_sum_per_query_k": 560.271074,
+  "overlap_with_ref": 0.4496666666666666
+ },
+ {
+  "cut": 3,
+  "variant": "L2_r256_topc05",
+  "terms": 246.889,
+  "mass_top": 0.06404127180576324,
+  "df_mean": 191545.67066666667,
+  "df_median": 114469.5,
+  "df_sum_per_query_k": 574.637012,
+  "overlap_with_ref": 0.6513333333333332
+ },
+ {
+  "cut": 3,
+  "variant": "L2_r256_flops03",
+  "terms": 252.971,
+  "mass_top": 0.0628339946269989,
+  "df_mean": 145384.88516666667,
+  "df_median": 97863.0,
+  "df_sum_per_query_k": 436.1546555,
+  "overlap_with_ref": 0.6645
+ },
+ {
+  "cut": 3,
+  "variant": "L2_r256_bb_qrels",
+  "terms": 117.159,
+  "mass_top": 0.1116478368639946,
+  "df_mean": 173252.87816666666,
+  "df_median": 106683.0,
+  "df_sum_per_query_k": 519.7586345,
+  "overlap_with_ref": 0.6451666666666668
+ },
+ {
+  "cut": 10,
+  "variant": "teacher",
+  "terms": 291.6705,
+  "mass_top": 0.1563928872346878,
+  "df_mean": 186889.4704,
+  "df_median": 112388.5,
+  "df_sum_per_query_k": 1868.8947039999998,
+  "overlap_with_ref": 1.0
+ },
+ {
+  "cut": 10,
+  "variant": "L2_r256",
+  "terms": 320.967,
+  "mass_top": 0.15391162037849426,
+  "df_mean": 184565.35935,
+  "df_median": 111150.5,
+  "df_sum_per_query_k": 1845.6535935,
+  "overlap_with_ref": 0.73355
+ },
+ {
+  "cut": 10,
+  "variant": "L4",
+  "terms": 265.4065,
+  "mass_top": 0.17820866405963898,
+  "df_mean": 179348.85105,
+  "df_median": 107351.0,
+  "df_sum_per_query_k": 1793.4885105,
+  "overlap_with_ref": 0.76875
+ },
+ {
+  "cut": 10,
+  "variant": "L2",
+  "terms": 260.7435,
+  "mass_top": 0.18475280702114105,
+  "df_mean": 178497.866,
+  "df_median": 106739.0,
+  "df_sum_per_query_k": 1784.97866,
+  "overlap_with_ref": 0.7392000000000001
+ },
+ {
+  "cut": 10,
+  "variant": "L1_r256",
+  "terms": 345.092,
+  "mass_top": 0.15345852077007294,
+  "df_mean": 182904.0799,
+  "df_median": 111015.0,
+  "df_sum_per_query_k": 1829.040799,
+  "overlap_with_ref": 0.68895
+ },
+ {
+  "cut": 10,
+  "variant": "L0_r256",
+  "terms": 330.6595,
+  "mass_top": 0.19202402234077454,
+  "df_mean": 188576.23195,
+  "df_median": 114310.0,
+  "df_sum_per_query_k": 1885.7623194999999,
+  "overlap_with_ref": 0.5824499999999999
+ },
+ {
+  "cut": 10,
+  "variant": "L2_r256_topc05",
+  "terms": 246.889,
+  "mass_top": 0.1814952939748764,
+  "df_mean": 190711.63175,
+  "df_median": 113881.0,
+  "df_sum_per_query_k": 1907.1163175,
+  "overlap_with_ref": 0.7486
+ },
+ {
+  "cut": 10,
+  "variant": "L2_r256_flops03",
+  "terms": 252.971,
+  "mass_top": 0.17620348930358887,
+  "df_mean": 161325.44125,
+  "df_median": 103272.0,
+  "df_sum_per_query_k": 1613.2544125000002,
+  "overlap_with_ref": 0.7428
+ },
+ {
+  "cut": 10,
+  "variant": "L2_r256_bb_qrels",
+  "terms": 117.159,
+  "mass_top": 0.30201464891433716,
+  "df_mean": 187260.64665,
+  "df_median": 110218.0,
+  "df_sum_per_query_k": 1872.6064665000001,
+  "overlap_with_ref": 0.7279500000000001
+ }
+]

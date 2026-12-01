@@ -1,0 +1,70 @@
+[
+ {
+  "key": "exact",
+  "cache_size": 502939,
+  "hit_rate": 0.0,
+  "lookup_median_us": 0.38
+ },
+ {
+  "key": "norm",
+  "cache_size": 500676,
+  "hit_rate": 0.006,
+  "lookup_median_us": 2.29,
+  "overlap@10_on_hits": 0.9417,
+  "MRR@10_with_cache": 0.8471,
+  "overlap@10_vs_ref_with_cache": 0.9997,
+  "examples": [
+   [
+    "what ethnicity is dwayne johnson?",
+    "what ethnicity is dwayne johnson"
+   ],
+   [
+    "what is meningitis.",
+    "what is meningitis"
+   ],
+   [
+    "when was tv invented?",
+    "when was tv invented"
+   ],
+   [
+    "_______ is a fuel produced by fermenting crops.",
+    "_______ is a fuel produced by fermenting crops"
+   ],
+   [
+    "is ocd a disease?",
+    "is ocd a disease"
+   ]
+  ]
+ },
+ {
+  "key": "bag",
+  "cache_size": 499270,
+  "hit_rate": 0.0115,
+  "lookup_median_us": 3.49,
+  "overlap@10_on_hits": 0.9478,
+  "MRR@10_with_cache": 0.8471,
+  "overlap@10_vs_ref_with_cache": 0.9994,
+  "examples": [
+   [
+    "cause of the bipolar disorder",
+    "the cause of bipolar disorder"
+   ],
+   [
+    "what ethnicity is dwayne johnson?",
+    "what ethnicity is dwayne johnson"
+   ],
+   [
+    "what is meningitis.",
+    "what is meningitis"
+   ],
+   [
+    "when was tv invented?",
+    "when tv was invented"
+   ],
+   [
+    "_______ is a fuel produced by fermenting crops.",
+    "_______ is a fuel produced by fermenting crops"
+   ]
+  ]
+ }
+]
